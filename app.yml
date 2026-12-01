@@ -15,9 +15,10 @@ application:
 runtime:
   cpu: 1024
   memory: 2048
-  # Pennsieve also runs it as a Lambda step when it fits; listing lambda is not needed.
+  # Listing lambda explicitly otherwise it cannot be chosen on the first run
   computeTypes:
     - standard
+    - lambda
 parameters:
   - name: CONSENT_GROUP
     label: Consent group
